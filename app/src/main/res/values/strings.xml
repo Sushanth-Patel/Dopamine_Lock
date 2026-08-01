@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Dopamine Lock</string>
+    <string name="accessibility_service_description">Enables real-time application usage monitoring and compliance enforcement.</string>
+    <string name="device_admin_description">Maintains the integrity of the application management protocols.</string>
+</resources>

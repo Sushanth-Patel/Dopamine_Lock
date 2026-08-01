@@ -1,0 +1,6 @@
+[
+  {"id": 1, "question": "12 + 15", "answer": "27", "hint": "Addition"},
+  {"id": 2, "question": "Square root of 144", "answer": "12", "hint": "12 * 12 = 144"},
+  {"id": 3, "question": "What is 7 * 8?", "answer": "56", "hint": "Multiplication table"},
+  {"id": 4, "question": "What is the capital of France?", "answer": "Paris", "hint": "Eiffel Tower"}
+]
