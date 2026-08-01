@@ -63,6 +63,6 @@ Enable Accessibility Service for the app.
 ---
 **Download the App**
 
-[![Download APK](https://img.shields.io/badge/Download-APK-blue)](https://github.com/Sushanth-Patel/Dopamine_Lock/releases/download/v1.0.0/app-release.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK-blue)]([https://github.com/Sushanth-Patel/Dopamine_Lock/releases/tag/v1.0.0])
 
 ---
