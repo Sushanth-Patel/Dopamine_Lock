@@ -61,8 +61,8 @@ Enable Overlay permission.
 Enable Accessibility Service for the app.
 
 ---
-**Download the App**
+**Click to download the App**
 
-[![Click to download APK](https://img.shields.io/badge/Click-to-download-APK-blue)](https://github.com/Sushanth-Patel/Dopamine_Lock/releases/download/v1.0.0/app-debug.apk)
+[![Download APK](https://img.shields.io/badge/Download-APK-blue)](https://github.com/Sushanth-Patel/Dopamine_Lock/releases/download/v1.0.0/app-debug.apk)
 
 ---
