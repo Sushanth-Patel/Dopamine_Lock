@@ -59,3 +59,10 @@ This app needs special permissions to work properly. You'll be prompted to enabl
 Enable Device Administrator.
 Enable Overlay permission.
 Enable Accessibility Service for the app.
+
+---
+**Download the App**
+
+[![Download APK](https://img.shields.io/badge/Download-APK-blue)](https://github.com/YourUsername/Dopamine_Lock/releases/download/v1.0.0/app-release.apk)
+
+---
