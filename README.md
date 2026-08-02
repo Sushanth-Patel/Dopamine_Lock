@@ -2,7 +2,7 @@
 
 **Break the scroll. Reclaim your focus.**
 
-An Android app that helps you break phone addiction by blocking distracting apps with quizzes, urge‑surfing exercises, and journaling—all wrapped in a clean Jetpack Compose UI.
+An Android app that helps you break phone addiction by blocking distracting apps with quizzes, urge‑surfing exercises, and journaling - all wrapped in a clean Jetpack Compose UI.
 
 ---
 
