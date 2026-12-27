@@ -1,4 +1,4 @@
-﻿# Dopamine Lock
+# Dopamine Lock
 
 **Break the scroll. Reclaim your focus.**
 
@@ -9,12 +9,12 @@ An Android app that helps you cut down phone addiction by blocking distracting a
 ## Key Features
 
 - **App Blocking:** Select any app to lock. When opened, the lock screen appears.
-- **Quiz Unlock:** Answer educational questions (loaded from questions.json) to earn 5 minutes of usage.
+- **Quiz Unlock:** Answer educational questions (loaded from `questions.json`) to earn 5 minutes of usage.
 - **Urge Surfing:** Guided mindfulness exercises to ride out cravings without giving in.
 - **Journaling:** Log thoughts, triggers, and daily progress to build self-awareness.
 - **Usage Tracking:** Background service tracks how long you spend in apps.
-- **Auto-Restart:** Tracking resumes automatically after device reboot (via BootReceiver).
-- **Brain Gate:** An extra mindfulness checkpoint before unlocking (see BrainGateActivity).
+- **Auto-Restart:** Tracking resumes automatically after device reboot (via `BootReceiver`).
+- **Brain Gate:** An extra mindfulness checkpoint before unlocking (see `BrainGateActivity`).
 
 ---
 
@@ -24,8 +24,8 @@ This app requires special Android permissions to block apps properly. You will b
 
 | Permission | Why it is needed |
 | :--- | :--- |
-| **Device Administrator** | To reliably lock and manage apps (DeviceAdminReceiver). |
-| **Overlay / Draw over other apps** | To show the lock screen overlay when a blocked app is opened (OverlayActivity). |
+| **Device Administrator** | To reliably lock and manage apps (`DeviceAdminReceiver`). |
+| **Overlay / Draw over other apps** | To show the lock screen overlay when a blocked app is opened (`OverlayActivity`). |
 | **Accessibility Service** | To detect when blocked apps are launched. |
 | **Storage (optional)** | For exporting or importing journal data. |
 
@@ -42,7 +42,7 @@ Without these permissions, app blocking will not work as expected.
 | Architecture | MVVM (ViewModel + Repository) |
 | Local Database | Room (SQLite) |
 | Dependency Injection | Manual (no Dagger/Hilt) |
-| Background Processing | Service + BroadcastReceiver |
+| Background Processing | `Service` + `BroadcastReceiver` |
 | Build System | Gradle (Kotlin DSL) |
 
 ---
@@ -50,9 +50,9 @@ Without these permissions, app blocking will not work as expected.
 ## How to Run
 
 1. Clone the repo:
-   ``bash
+   ```bash
    git clone https://github.com/Sushanth-Patel/Dopamine_Lock.git
-   ``
+   ```
 2. Open the project in Android Studio.
 3. Wait for Gradle sync to finish.
 4. Connect a device or emulator (API 24+) and hit Run.
